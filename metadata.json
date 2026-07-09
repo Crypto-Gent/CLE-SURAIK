@@ -1,0 +1,6 @@
+{
+  "name": "CLE Prep",
+  "description": "An offline-first review platform and exam simulator for Filipino criminology students preparing for the licensure exam, featuring subject handouts, quiz practice, and a smart Gemini-powered PDF content upload system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
